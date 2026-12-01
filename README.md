@@ -22,3 +22,5 @@ Hey hey, wait a minute. Before you learn from me, you wonder, "Who am I?" Right?
 I did my Bachelor's of Technology in Artificial Intelligence and Data Science at Panimalar Engineering College, which is affiliated to Anna University. I have two international conferences and one research article, and I am currently working as a data science intern at Nexia Technologies. I am here in this repo to document the things that I have learned and also need to teach these to people who cross this repository.
 
 The updates are going to come daily, so please stay tuned and learn with me.  And before that, I want to make sure I'm not going to use any large language models like ChatGPT or Claude to generate these classes. I'm going to teach you the things that I already know, but I am going to use Wispr Flow for dictating because who types these days when we have tools like these? 
+
+all of the repository links which will be provided for learning will be uploaded in the below section.

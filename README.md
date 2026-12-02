@@ -9,9 +9,9 @@ In this repository, learn with me. We are going to understand the fundamentals o
 4. Learn Matplotlib, because it would be easier for us to convert this theory into a practical environment.
 5. Scikit-Learn
 Please keep that in mind. I also have:
-- A separate repository to practice your Python. in the name of "Code_grind"
-- A separate repository which has all the activities that can be done on NumPy. in the name of "Numpy_grind"
-- A separate repository for Pandas . in the name of "Pandas grind"
+- A separate repository to practice your Python. in the name of "Code_grind" https://github.com/saudjabarali/code-grind
+- A separate repository which has all the activities that can be done on NumPy. in the name of "Numpy_grind" https://github.com/saudjabarali/numpy-grind
+- A separate repository for Pandas . in the name of "Pandas grind" https://github.com/saudjabarali/pandas_grind
 
 
 be active and learn with me..
@@ -23,4 +23,3 @@ I did my Bachelor's of Technology in Artificial Intelligence and Data Science at
 
 The updates are going to come daily, so please stay tuned and learn with me.  And before that, I want to make sure I'm not going to use any large language models like ChatGPT or Claude to generate these classes. I'm going to teach you the things that I already know, but I am going to use Wispr Flow for dictating because who types these days when we have tools like these? 
 
-all of the repository links which will be provided for learning will be uploaded in the below section.

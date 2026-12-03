@@ -31,3 +31,12 @@ so later it can help to denoise the image in the future.
 
 - Conditioning: a process where we use it to polish our query into an input, 
 which later changes into text, which an image in a text-to-image generator will be processed on.
+
+ Classifier-free guidance
+
+Classifier-free guidance is a technique used in diffusion models. 
+It follows conditional signals, such as prompts. 
+It combines conditional and unconditional predictions to maintain the influence of the prompt during sampling. 
+The guidance scale measures the strength of the matching with the prompt. 
+The higher the scale, the closer it is to the prompt, whereas a very high scale might destroy image quality and give unstable predictions. 
+It is called classifier-free guidance because it does not need a separate classifier step during sampling. 

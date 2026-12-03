@@ -40,3 +40,11 @@ It combines conditional and unconditional predictions to maintain the influence 
 The guidance scale measures the strength of the matching with the prompt. 
 The higher the scale, the closer it is to the prompt, whereas a very high scale might destroy image quality and give unstable predictions. 
 It is called classifier-free guidance because it does not need a separate classifier step during sampling. 
+
+Okay, now let's discuss the complete image generation process. 
+
+Text-to-image generation using a diffusion model begins with encoding the user's prompt into a representation that conditions the generation process. 
+The model starts with random noise and progressively denoises it based on the condition signals. Using training provided by a neural network 
+classifier frre-guidance is used to strengthen the influence of the prompt. By combining conditioning, conditional, and unconditional predictions, 
+the denoising steps are performed using a sampling method such as DDPM and DDIM. DDIM can often reduce the sampling steps, making generation faster. 
+The final output is an image generated to match the prompt. 
